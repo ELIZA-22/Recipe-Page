@@ -1,0 +1,13 @@
+{
+  "folders": [
+	{
+		"path": ".."
+	},
+	{
+		"path": "../../../recipe.html"
+	}
+],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "fonts"
+  }
+}
